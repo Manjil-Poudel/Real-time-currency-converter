@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet"
+     href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" 
+     integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" 
+     crossorigin="anonymous" 
+     referrerpolicy="no-referrer" />
+</head>
+<body>
+    <div class="container">
+        <div class="title">
+            <p class="title-p">Currency Converter</p>
+        </div>
+
+        <div class="amt">
+            <label class="amt-label" for="number">Enter Amount</label><br>
+            <input type="number" class="amt-container" id="number" value="1">
+        </div>
+
+        <div class="currTo">
+            <div class="from">
+                <label for="from">From</label><br>
+                <div class="fflag">
+                <img src="https://flagsapi.com/US/flat/64.png" class="img">
+                <select class="select" id="from"></select>
+                </div>
+            </div>
+            <div class="arrows"><i class="fa-solid fa-arrow-right-arrow-left"></i></div>
+            <div class="to">
+                <label for="to">To</label><br>
+                <div class="tflag">
+                <img src="https://flagsapi.com/NP/flat/64.png" class="img">
+                <select class="select" id="to">
+                </select>
+                </div>
+            </div>
+        </div>
+
+        <div class="rate">1 USD = 142.05 NPR</div>
+
+        <div class="exchange">
+            <button class="btn">Get The Exchange Rate</button>
+        </div>
+    </div>
+    <script src="codes.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
